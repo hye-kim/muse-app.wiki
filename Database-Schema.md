@@ -7,11 +7,12 @@
 | `email`          | string(50)    | not null, unique              |
 | `about`          | text          | not null                      |
 | `hashedPassword` | string.binary | not null                      |
-| `profilePic`     | text          | not null                      |
+| `profilePic`     | string(255)   | not null                      |
 
 - A `user` **.hasMany** `annotations`
 - A `user` **.hasMany** `comments`
-- A `user` **.hasMany** `votes`
+- A `user` **.hasMany** `annotation_votes`
+- A `user` **.hasMany** `commenet_votes`
 
 ## `poets`
 
@@ -63,7 +64,7 @@
 - FOREIGN KEY `user_id` REFERENCES `users(id)`
 - FOREIGN KEY `poem_id` REFERENCES `poems(id)`
 
-## `votes`
+## `annotation_votes`
 
 | **Column Name** | **Data Type** | **Details**                   |
 | --------------- | ------------- | ----------------------------- |
@@ -72,10 +73,24 @@
 | `user_id`       | integer       | not null, foreignKey          |
 | `poem_id`       | integer       | not null, foreignKey          |
 
-- A `user` **.hasMany** `followedUserId`
-- A `followedUserId` **.belongsTo** `user`
-- FOREIGN KEY `userId` REFERENCES `Users(id)`
-- FOREIGN KEY `followedUserId` REFERENCES `Users(id)`
+- An `annotation_vote` **.belongsTo** a `user`
+- An `annotation_vote` **.belongsTo** a `poem`
+- FOREIGN KEY `user_id` REFERENCES `users(id)`
+- FOREIGN KEY `poem_id` REFERENCES `poems(id)`
+
+## `comment_votes`
+
+| **Column Name** | **Data Type** | **Details**                   |
+| --------------- | ------------- | ----------------------------- |
+| `id`            | integer       | serial, not null, primary key |
+| `vote`          | integer       | not null, foreignKey          |
+| `user_id`       | integer       | not null, foreignKey          |
+| `poem_id`       | integer       | not null, foreignKey          |
+
+- A `comment_vote` **.belongsTo** a `user`
+- A `comment_vote` **.belongsTo** a `poem`
+- FOREIGN KEY `user_id` REFERENCES `users(id)`
+- FOREIGN KEY `poem_id` REFERENCES `poems(id)`
 
 <!--
 TODO: either create multiple tables for votes or use polymorphic associations for votes and annotations/comments
