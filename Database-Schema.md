@@ -3,11 +3,11 @@
 | **Column Name**  | **Data Type** | **Details**                   |
 | ---------------- | ------------- | ----------------------------- |
 | `id`             | integer       | serial, not null, primary key |
-| `username`       | string(25)    | not null, unique              |
-| `email`          | string(50)    | not null, unique              |
-| `about`          | text          | not null                      |
+| `username`       | string(30)    | not null, unique              |
+| `email`          | string(256)   | not null, unique              |
+| `about`          | text          |                               |
 | `hashedPassword` | string.binary | not null                      |
-| `profilePic`     | string(255)   | not null                      |
+| `profilePic`     | text          |                               |
 
 - A `user` **.hasMany** `annotations`
 - A `user` **.hasMany** `comments`

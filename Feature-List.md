@@ -25,6 +25,8 @@
 - Logged in users can delete the comments that they have made
 
 ## User Profiles / Poet Profiles
+- Users can view other users' profiles
+- Users can view poets' profiles
 
 ## Votes
 - Logged in users can upvote / downvote annotations

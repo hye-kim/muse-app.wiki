@@ -1,7 +1,30 @@
-## `Users`
+### `Users`
+- `GET` `api/users/ - returns all users
+- `GET` `api/users/:id` - returns specific user's information
+- `POST` `api/users` - creates a new user
 
-### `api/users`
-- `GET` `/api/users/:id` - returns specific user information
-- `POST` `/api/users` - signs up new user
+### `Session`
+- `POST` `api/session` - logs in a user
+- `DELETE` `api/session` - logs out a user
 
-## `Poems`
+### `Poems`
+- `GET` `api/poems` - returns all poems
+- `POST` `api/poems` - creates a new poem
+- `GET` `api/poems/:id` - returns a specific poem's information
+- `PUT` `api/poems/:id` - edits a specific poem
+- `DELETE` `api/poems/:id` - deletes a specific poem
+
+### `Annotations`
+- `GET` `api/annotations` - returns all the annotations on a specific poem
+- `POST` `api/annotations` - creates a new annotation on a specific poem
+- `PUT` `api/annotations/:id` - edits an annotation on a specific poem
+- `DELETE` `api/annotations/:id` - deletes an annotation on a specific poem
+
+### `Comments`
+- `GET` `api/comments` - returns all the comments on a specific poem
+- `POST` `api/comments/` - creates a new comment on a specific poem
+- `PUT` `api/comments/:id` - edits a comment on a specific poem
+- `DELETE` `api/comments/:id` - deletes a comment on a specific poem
+
+### `Votes`
+-
