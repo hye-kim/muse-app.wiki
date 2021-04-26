@@ -7,7 +7,7 @@
 | `email`          | string(256)   | not null, unique              |
 | `about`          | text          |                               |
 | `hashedPassword` | string.binary | not null                      |
-| `picture`     | text          |                               |
+| `picture`        | text          |                               |
 
 - A `user` **.hasMany** `annotations`
 - A `user` **.hasMany** `comments`
@@ -20,7 +20,7 @@
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
 | `name`          | string(100)   | not null                      |
-| `picture`    | string(256)   | not null                      |
+| `picture`       | string(256)   | not null                      |
 
 - A `poet` **.hasMany** `poems`
 
@@ -42,6 +42,7 @@
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
 | `body`          | text          | not null                      |
+| `line_num`      | integer       | not null                      |
 | `user_id`       | integer       | not null, foreignKey          |
 | `poem_id`       | integer       | not null, foreignKey          |
 
