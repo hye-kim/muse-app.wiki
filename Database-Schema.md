@@ -7,7 +7,7 @@
 | `email`          | string(256)   | not null, unique              |
 | `about`          | text          |                               |
 | `hashedPassword` | string.binary | not null                      |
-| `profilePic`     | text          |                               |
+| `picture`     | text          |                               |
 
 - A `user` **.hasMany** `annotations`
 - A `user` **.hasMany** `comments`
@@ -20,7 +20,7 @@
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
 | `name`          | string(100)   | not null                      |
-| `profilePic`    | string(255)   | not null                      |
+| `picture`    | string(256)   | not null                      |
 
 - A `poet` **.hasMany** `poems`
 
@@ -29,7 +29,7 @@
 | **Column Name** | **Data Type** | **Details**                   |
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
-| `title`         | string(255)   | not null                      |
+| `title`         | string(256)   | not null                      |
 | `body`          | text          | not null                      |
 | `poet_id`       | integer       | not null, foreignKey          |
 

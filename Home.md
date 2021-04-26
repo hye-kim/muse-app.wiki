@@ -1,6 +1,6 @@
 # Welcome to the Muse Wiki
 
-## [Back End Routes](https://github.com/hye-kim/muse-app/wiki/Backend-Routes)
+## [API Documentation](https://github.com/hye-kim/muse-app/wiki/API-Documentation)
 
 ## [Database Schema](https://github.com/hye-kim/muse-app/wiki/Database-Schema)
 

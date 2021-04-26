@@ -1,7 +1,8 @@
 ### `Users`
-- `GET` `api/users/ - returns all users
-- `GET` `api/users/:id` - returns specific user's information
+- `GET` `api/users/` - returns all users
 - `POST` `api/users` - creates a new user
+- `GET` `api/users/:id` - returns specific user's information
+- `PUT` `api/users/:id` - edits a specific user's information
 
 ### `Session`
 - `POST` `api/session` - logs in a user
