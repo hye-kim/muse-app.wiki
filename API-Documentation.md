@@ -28,4 +28,9 @@
 - `DELETE` `api/comments/:id` - deletes a comment on a specific poem
 
 ### `Votes`
--
+- `GET` `api/annotations/:id/votes` - returns all the votes on a specific annotation
+- `GET` `api/comments/:id/votes` - - returns all the votes on a specific comment
+- `POST` `api/annotations/:id/votes` - creates a new vote on a specific annotation
+- `POST` `api/comments/:id/votes` - creates a new vote on a specific comment
+- `PUT` `api/annotations/:id/votes` - edits a vote on a specific comment
+- `PUT` `api/comments/:id/votes` - edits a vote on a specific comment
