@@ -70,7 +70,7 @@
 | **Column Name** | **Data Type** | **Details**                   |
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
-| `vote`          | integer       | not null, foreignKey          |
+| `vote`          | integer       | not null          |
 | `user_id`       | integer       | not null, foreignKey          |
 | `poem_id`       | integer       | not null, foreignKey          |
 
@@ -84,7 +84,7 @@
 | **Column Name** | **Data Type** | **Details**                   |
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
-| `vote`          | integer       | not null, foreignKey          |
+| `vote`          | integer       | not null          |
 | `user_id`       | integer       | not null, foreignKey          |
 | `poem_id`       | integer       | not null, foreignKey          |
 
